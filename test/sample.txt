@@ -1,0 +1,10 @@
+The quick brown fox jumps over the lazy dog.
+Pack my box with five dozen liquor jugs.
+How vexingly quick daft zebras jump!
+The five boxing wizards jump quickly.
+
+This file is used to test the Huffman compression tool.
+It contains a variety of characters and words to ensure
+the frequency analysis and encoding work correctly.
+
+aaaaabbbbbbbcccccccccddddddddddeeeeeeeeeeeeeeeeee
